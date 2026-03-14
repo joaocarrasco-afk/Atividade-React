@@ -1,0 +1,111 @@
+import { StyleSheet } from 'react-native';
+const mascara = StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: 'center',
+    backgroundColor: 'rgba(255,255,255,255.255)',
+    alignItems: 'center',
+  },
+  paragraph: {
+    margin: 24,
+    fontSize: 18,
+    fontWeight: 'bold',
+    textAlign: 'center',
+  },
+  img: {
+    flex: 1,
+    justifyContent: 'center',
+    backgroundColor: '#ecf0f1',
+    padding: 8,
+  },
+  titulo: {
+    color: '#230440',
+    fontSize: 22,
+    fontWeight: '700',
+    letterSpacing: 4,
+    marginBottom: 6,
+  },
+  subtitulo: {
+    color: '#666',
+    fontSize: 12,
+    letterSpacing: 2,
+    paddingBottom: 10,
+  },
+  barraFundo: {
+    width: 80,
+    height: 4,
+    backgroundColor: '#1e1e1e',
+    borderRadius: 2,
+    marginTop: 30,
+    overflow: 'hidden',
+  },
+  barraFill: {
+    width: '45%',
+    height: '100%',
+    backgroundColor: '#470880',
+    borderRadius: 2,
+  },
+  logo: {
+    width: 160,
+    height: 160,
+    marginBottom: 20,
+  },
+    card: {
+    width: '100%',
+    backgroundColor: '#470880',
+    borderRadius: 16,
+    padding: 24,
+    borderWidth: 1,
+    borderColor: '#2a2a2a',
+  },
+    input: {
+    backgroundColor: '#fff',
+    borderRadius: 8,
+    borderWidth: 1,
+    borderColor: '#2a2a2a',
+    paddingHorizontal: 16,
+    paddingVertical: 13,
+    color: '#555',
+    fontSize: 14,
+    marginBottom: 10,
+  },
+    botao: {
+    backgroundColor: '#230440',
+    borderRadius: 8,
+    paddingVertical: 14,
+    alignItems: 'center',
+    marginTop: 6,
+
+  },
+    botaoTexto: {
+    color: '#fff',
+    fontSize: 15,
+    fontWeight: '700',
+  },
+    overlay: {
+    flex: 1,
+    backgroundColor: 'rgba(255,255,255,255.255)',
+    alignItems: 'center',
+    justifyContent: 'center',
+    padding: 32,
+  },
+    containeruser: {
+    flex: 1,
+    justifyContent: 'center',
+    backgroundColor: '#ff0',
+    alignItems: 'center',
+  },
+    containercliente: {
+    flex: 1,
+    justifyContent: 'center',
+    backgroundColor: '#470880',
+    alignItems: 'center',
+  },
+    containerproduto: {
+    flex: 1,
+    justifyContent: 'center',
+    backgroundColor: '#0f0',
+    alignItems: 'center',
+  },
+});
+export default mascara;

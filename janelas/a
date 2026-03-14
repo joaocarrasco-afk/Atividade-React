@@ -1,0 +1,20 @@
+  async function Prepare() {
+    try {
+      await new Promise(tempo => setTimeout(tempo, 3000));
+    } catch (e) {
+      alert(e);
+    } finally {
+      navigation.navigate('Login');
+    }
+  }
+  Prepare();
+
+    titulo: {
+    color: '#fff',
+    fontSize: 22,
+    fontWeight: '700',
+    letterSpacing: 4,
+    marginBottom: 6,
+  },
+
+});
